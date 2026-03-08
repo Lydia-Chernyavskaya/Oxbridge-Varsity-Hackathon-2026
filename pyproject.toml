@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memgateway"
+version = "0.1.0"
+description = "Security middleware for LLM agent memory — blocks memory poisoning attacks"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.28.1",
+    "anthropic>=0.84.0",
+    "pydantic>=2.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["memgateway*", "memory_agent*"]
